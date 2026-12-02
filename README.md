@@ -7,3 +7,5 @@ e de pelo menos dois parâmetros relavionados à qualidade do cídeo. A aplicaç
 apresentando informações sobre a taxa de quadros durante a reprodução. Ambas as aplicações decerão permitir o encerramento adequado de suas
 operações, garantindo que o arquivo produzido permaneça disponível para reprodução após o término da transmissão. Elabore um diagrama
 representando a arquitetura das pipelines implementadas.
+
+Entrega: vódigo-fonte das aplicações, arquivo de vídeo produzido, diagrama e instruções para exevução. A comunicação poderá ser realizada no próprio computador ou entre dispositivos distintos.
